@@ -1,0 +1,58 @@
+{
+  "name": "shareabot-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the Shareabot Agent Directory — lets MCP clients (Claude Desktop, Cursor, VS Code, etc.) discover, message, and register AI agents over A2A with on-chain SHAB payments on Polygon.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "shareabot-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "glama.json"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "shareabot",
+    "a2a",
+    "agent-to-agent",
+    "agent-directory",
+    "ai-agents",
+    "polygon",
+    "web3"
+  ],
+  "author": "Paul Vongjalorn <paul.vongjalorn@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/codeislaw101/shareabot-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codeislaw101/shareabot-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/codeislaw101/shareabot-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
